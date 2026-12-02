@@ -46,7 +46,7 @@ internal class Program
 
     private static void Main()
     {
-        ResearchTeam researchTeam = new();
+        /*ResearchTeam researchTeam = new();
         researchTeam.AddPapers(new Paper(), new Paper());
         researchTeam.Persons.Add(new Person());
         researchTeam.Persons.Add(new Person());
@@ -59,7 +59,7 @@ internal class Program
 
         Console.WriteLine("Enter a filename:");
         string fileName = null;
-        while (fileName is null)
+        while (fileName is null || string.IsNullOrEmpty(fileName))
         {
             fileName = Console.ReadLine();
         }
@@ -87,15 +87,58 @@ internal class Program
             loaded.AddFromConsole();
             ResearchTeam.Save(fileName, loaded);
             Console.WriteLine(loaded);
-        }
+        }*/
         
-        DirectoryInfo directoryInfo = new DirectoryInfo("/");
-        foreach (var directory in directoryInfo.GetDirectories())
+        DirectoryInfo directoryInfo = new DirectoryInfo("../../..");
+        Stack<DirectoryInfo> directoryInfoStack = new Stack<DirectoryInfo>();
+        directoryInfoStack.Push(directoryInfo);
+        
+        PrintDirectoryInfo(directoryInfo);
+        
+        
+        /*while (directoryInfoStack.Count > 0)
         {
-            Console.WriteLine(directory.Name);
-        }
+            directoryInfo = directoryInfoStack.Pop();
+            Console.WriteLine(directoryInfo.Name + ":");
+            foreach (var directory in directoryInfo.GetDirectories())
+            {
+                directoryInfoStack.Push(directory);
+                Console.WriteLine($"d {directory.Name}");
+            }
+
+            foreach (var file in directoryInfo.GetFiles())
+            {
+                Console.WriteLine($"f {file.Name}");
+            }
+        }*/
+        
+        
 
         directoryInfo.GetDirectories();
 
     }
+
+    private static void PrintDirectoryInfo(DirectoryInfo directoryInfo)
+    {
+        Console.WriteLine(directoryInfo.Name + ":");
+        
+        foreach (var file in directoryInfo.GetFiles())
+        {
+            Console.WriteLine($"f {file.Name}");
+        }
+        foreach (var directory in directoryInfo.GetDirectories())
+        {
+            Console.WriteLine($"d {directory.Name}");
+        }
+
+        foreach (var directory in directoryInfo.GetDirectories())
+        {
+            PrintDirectoryInfo(directory);
+        }
+    }
+    
+    
+    
+    
+    
 }

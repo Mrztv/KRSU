@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Общие понятия теории физической культуры"
             }
+          },
+          {
+            "id": "6d6c393a2726473b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Физика/Лекция 27.08.26.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Лекция 27.08.26"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,10 +203,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "7c6c7321a397ebc5",
+  "active": "6d6c393a2726473b",
   "lastOpenFiles": [
-    "ООП/Obsidian/Untitled.md",
+    "Pasted image 20261127125203.png",
+    "Pasted image 20261127125138.png",
+    "Pasted image 20261127125144.png",
+    "Физика/Лекция 27.08.26.md",
+    "Физика/Pasted image 20261127120624.png",
+    "Физика/Pasted image 20261127115534.png",
+    "Физика/Pasted image 20261127115326.png",
     "Физра/Общие понятия теории физической культуры.md",
+    "Физика",
+    "ООП/Obsidian/Untitled.md",
     "ООП/Obsidian"
   ]
 }
