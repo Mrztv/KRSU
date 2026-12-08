@@ -1,6 +1,4 @@
-﻿using System.IO.Compression;
-
-namespace Lab10;
+﻿namespace Lab10;
 
 internal class Program
 {
@@ -22,9 +20,9 @@ internal class Program
 
     private static void part1()
     {
-        Part1.Task1();
-        Part1.Task2();
-        Part1.Task3();
+        // Part1.Task1();
+        // Part1.Task2();
+        // Part1.Task3();
         Part1.Task4();
     }
 
